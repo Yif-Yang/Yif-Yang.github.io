@@ -1485,6 +1485,7 @@ html[data-theme="light"] .theme-icon--moon {
 
 .star-row--skillopt i { --value: 100%; }
 .star-row--llm2clip i { --value: 42%; }
+.star-row--freehand i { --value: 38%; }
 .star-row--resource2skill i { --value: 35%; }
 .star-row--world-r1 i { --value: 30%; }
 .star-row--latent-memory i { --value: 24%; }
